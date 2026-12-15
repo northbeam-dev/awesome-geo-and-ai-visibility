@@ -160,6 +160,13 @@ A neutral overview of web tools for testing AI crawler access, citation gaps, an
 
 ---
 
+## Engineering Postmortems & Release Logs
+
+- [CitedPulse v2.0 Fixes: Testing 12 AI Crawlers, Fixing a 1633x895 Pricing Fold Bug, and Dropping Self-Ranked Lists](https://dev.to/owenmiller92/citedpulse-v20-fixes-testing-12-ai-crawlers-fixing-a-1633x895-pricing-fold-bug-and-dropping-57fa) (Dev.to, 2026-12-15): Auditing 12 AI crawlers (`GPTBot`, `CCBot`, `PerplexityBot`, `Claude-User`) for non-JS SSR readability, fixing a US desktop `1633x895` `#pricing` fold issue with `boundingBox()`, and replacing self-ranked top lists with scenario-based objective comparison tables.
+- [CitedPulse Public Changelog](https://citedpulse.com/changelog): Chronological v2.0 release log covering AI crawler checks, vertical trackers, and transparent pricing updates.
+
+---
+
 ## Contributing
 
 Pull requests adding verified open-source GEO utilities, reproducible crawler benchmarks, or updated official bot documentation links are welcome. Please ensure every submitted URL returns `HTTP 200` and avoids promotional superlatives.
