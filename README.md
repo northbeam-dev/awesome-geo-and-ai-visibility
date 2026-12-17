@@ -143,6 +143,7 @@ Further reading: [Why Your Site Ranks on Google but Disappears in ChatGPT and Pe
 ## Open-Source Tools & Benchmarks
 
 - [citedpulse/ai-visibility-benchmark-2026](https://github.com/citedpulse/ai-visibility-benchmark-2026) — Open methodology notes, non-JS crawler readiness checklist, and 2026 AI search citation benchmark fixtures.
+- [Cleoooyan/ai-crawler-benchmark](https://github.com/Cleoooyan/ai-crawler-benchmark) — MIT-licensed empirical dataset testing 25 SaaS homepages across 12 AI crawler user-agents, edge WAF HTTP 403 responses, no-JS HTML word counts, and /llms.txt compliance (companion checker at [canbotread.com](https://canbotread.com/)).
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) — CLI utilities for parsing and validating `/llms.txt` files.
 - [northbeam-dev/ai-song-checker-cli](https://github.com/northbeam-dev/ai-song-checker-cli) — Example zero-dependency CLI & transparent methodology repo demonstrating off-site GitHub entity corroboration for audio forensics.
 - [northbeam-dev/floorplan-dxf-kit](https://github.com/northbeam-dev/floorplan-dxf-kit) — Example open-source CAD/DXF utility demonstrating developer-first documentation and structured tool discovery.
