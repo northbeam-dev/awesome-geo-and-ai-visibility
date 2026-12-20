@@ -146,6 +146,7 @@ Further reading: [Why Your Site Ranks on Google but Disappears in ChatGPT and Pe
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) — CLI utilities for parsing and validating `/llms.txt` files.
 - [northbeam-dev/ai-song-checker-cli](https://github.com/northbeam-dev/ai-song-checker-cli) — Example zero-dependency CLI & transparent methodology repo demonstrating off-site GitHub entity corroboration for audio forensics.
 - [northbeam-dev/floorplan-dxf-kit](https://github.com/northbeam-dev/floorplan-dxf-kit) — Example open-source CAD/DXF utility demonstrating developer-first documentation and structured tool discovery.
+- [Orkas SeoGeoAgent](https://orkas.ai/agents/seo-geo-agent/?source=gh_citedpulse) — Built-in agent in the MIT-licensed Orkas desktop app for reviewing public pages for technical SEO and AI-answer citation readiness, with a prioritized list of fixes. [Source](https://github.com/Orkas-AI/Orkas/tree/main/resources/builtin/marketplace/agents/e064dca9e1bd).
 
 ---
 
